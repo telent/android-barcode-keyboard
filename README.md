@@ -1,3 +1,7 @@
+This fork of a fork exists solely so that I can have  github actions build it. Original readme follows ...
+
+----
+
 # Upon the Matter of Why This Fork Was Necessitated: A Grievance Most Foul
 
 I beseech thee, dear reader, to lend me thine ear, for I have suffered an injustice so profound, so utterly unconscionable, that it would move even the most hardened of souls to weep.
